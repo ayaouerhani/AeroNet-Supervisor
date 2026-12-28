@@ -17,9 +17,6 @@ The project focused on designing a network infrastructure, implementing centrali
 - Automate monitoring reports using Python and the Zabbix API.
 - Generate and distribute reports automatically.
 
-## Project Architecture
-![Network Architecture](images/Screenshot 2026-12-28 223447.png)
-
 ## Technologies & Tools
 
 - **Networking:** Cisco IOS, VLAN, Inter-VLAN Routing, NAT/PAT
