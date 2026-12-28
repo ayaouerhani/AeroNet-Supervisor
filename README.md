@@ -17,6 +17,9 @@ The project focused on designing a network infrastructure, implementing centrali
 - Automate monitoring reports using Python and the Zabbix API.
 - Generate and distribute reports automatically.
 
+## Project Architecture
+![AeroNet Supervisor Network Architecture](images/network-architecture.png)
+
 ## Technologies & Tools
 
 - **Networking:** Cisco IOS, VLAN, Inter-VLAN Routing, NAT/PAT
